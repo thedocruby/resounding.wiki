@@ -1,0 +1,1 @@
+Welcome to the Resounding wiki! More coming soon! 😄

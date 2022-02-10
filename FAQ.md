@@ -12,6 +12,28 @@ This is the start of the Resounding FAQ Page. More will follow.
 
 </details>
 
+#### Does Resounding have good performance on low-end hardware?
+<details>
+<summary>Answer</summary>
+
+> See below on parallel wave tracing.
+
+</details>
+
+#### What is parallel wave tracing? What makes it good?
+<details>
+<summary>Answer</summary>
+
+> This comes in two parts: "parallel" and "wave tracing".
+
+> Basically, when I say "wave tracing" I'm talking about full audio ray tracing, including air absorption, reflection, dispersion, occlusion, etc. it's very analagous to path tracing in shaders. Now you may think that would be awful for performance, especially since the audio system Minecraft uses doesn't support it by default, so I can't use tools like the GPU to speed up the process. And in a way you'd be right.
+
+> The reason I can get such good performance out of this without good hardware is twofold: First, you really don't need very many rays to get an accurate-sounding effect. With low settings, I can get convincing reverb with only 64 rays per sound. That's the equivalent of running a high-end shader on the CPU, but with a screen resolution of only *8 by 8 pixels* (as opposed to most people's 1920 by 1080) and a framerate cap of 20 FPS. Definitely doable! The difference is that with shaders you need so many rays before it starts to become playable and realistic. But with sound, It's suprising how much immersion I can squeeze out of just a handful of rays!
+
+> The second factor that makes the performance so great is the "parallel" part. Parallel Processing (in this case Multithreading) can be tricky to pull off without causing issues. But when done correctly, it allows your CPU to multitask. This means that, depending on your specific processor, you could be tracing a dozen rays or more at the same time! This definitely helps performance, especially for people that have a decent CPU and want that extra immersion.
+
+</details>
+
 ## Versioning
 
 Note: For the most part, Resounding follows the guidelines of [Semantic Versioning](https://semver.org). If you have a question that is not answered here, try there. The sections below only cover pre-release versioning.
@@ -67,6 +89,14 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 > *Note: unlike beta candidates, release candidates (designated "rc") are only released if major bugs are found in the final testing phase between the last beta and the final release.*
 
 > *Note: bc and rc versions are only released for major versions (i.e. X.0.0)*
+
+</details>
+
+#### Can I use a build from GitHub Actions?
+<details>
+<summary>Answer</summary>
+
+> Short answer? No. These builds are designed not to work for normal use, and require a secret developer key to use. Not to mention, they are highly unstable and unpredictable. Also, no help and support will be provided for Actions builds, so if your game crashes and you loose all your stuff, consider yourself warned. They should only be used to aid in developing this mod or another. Contact Dr. Rubisco on discord if you are interested in applying for a developer key.
 
 </details>
 

@@ -2,6 +2,8 @@
 
 This is the start of the Resounding FAQ Page. More will follow. 
 
+## General
+
 #### What is Resounding?
 <details>
 <summary>Answer</summary>
@@ -12,7 +14,7 @@ This is the start of the Resounding FAQ Page. More will follow.
 
 ## Versioning
 
-Note: For the most part, Resounding follows the guidelines of [Semantic Versioning](https://semver.org). If you have a question that is not answered here, try there. The sections below cover almost exclusively pre-release versioning.
+Note: For the most part, Resounding follows the guidelines of [Semantic Versioning](https://semver.org). If you have a question that is not answered here, try there. The sections below only cover pre-release versioning.
 
 #### I hear Resounding is in alpha. WTF does that mean?
 <details>
@@ -82,6 +84,6 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 <details>
 <summary>Answer</summary>
 
-> Probably, but compatibility is not guaranteed for all mods. A list of guaranteed compatible mods will be added to the wiki soon:tm:. If you find a compatibility issue, please report it in the [issues tab](https://github.com/thedocruby/resounding/issues).
+> Probably, but compatibility is not guaranteed for all mods. A list of guaranteed compatible mods will be added to the wiki soon™. If you find a compatibility issue, please report it in the [issues tab](https://github.com/thedocruby/resounding/issues).
 
 </details>

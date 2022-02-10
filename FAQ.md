@@ -1,6 +1,8 @@
 **If you have a question you think belongs here, DO NOT HESITATE to submit an issue! All suggestions are appreciated!**
 
-This is the start of the Resounding FAQ Page. More will follow. 
+This is the start of the Resounding FAQ Page. More will follow.
+
+If you need an answer that is not on this page, you might want to ask for it in the [#help-and-support](https://discord.gg/ExGVC3PUHG) channel of the [official Discord](https://discord.gg/kdZ6gH7Hg6).
 
 ## General
 
@@ -9,6 +11,70 @@ This is the start of the Resounding FAQ Page. More will follow.
 <summary>Answer</summary>
 
 > I find your failure to [README](https://github.com/thedocruby/resounding/blob/master/README.md) concerning.
+
+</details>
+
+#### When can I expect the full release of Resounding? (1.0.0)
+<details>
+<summary>Answer</summary>
+
+> There is currently no ETA for the release, nor is there a deadline. However, you can follow the development and ask specific questions on the official Discord [here](https://discord.gg/kdZ6gH7Hg6).
+
+> A detailed roadmap is coming soon.
+
+</details>
+
+#### In the meantime, is it okay to use Alpha/Testing versions?
+<details>
+<summary>Answer</summary>
+
+> See the section on alphas [here](https://github.com/thedocruby/resounding/wiki/FAQ#i-hear-resounding-is-in-alpha-wtf-does-that-mean).
+
+</details>
+
+#### Is Resounding for Forge or Fabric?
+<details>
+<summary>Answer</summary>
+
+> Resounding is, and always will be, a Fabric mod. There are other mods that achieve similar effects for Forge. Contact Dr. Rubisco on discord if you are interested in porting the mod yourself.
+
+</details>
+
+#### Is Resounding a Client or Server mod?
+<details>
+<summary>Answer</summary>
+
+> Resounding **MUST** be installed on the client to work. Installing on the server is recommended for the best experience, but can be skipped if necessary.
+
+</details>
+
+#### What is the difference between Resounding and Sound Physics?
+<details>
+<summary>Answer</summary>
+
+> Resounding is a complete rewrite of Sound Physics, with the goal of being more accurate, more performant, more stable, and having more features than Sound Physics. When I started developing for Sound Physics, I quickly realized that the way it was implemented was fundamentally flawed, and the entire codebase needed to be rewritten before I could move on to more ambitious features. This realization is what led to the creation of Resounding.
+
+> Until the initial (1.0.0) release, Resounding will not officially have all of the same features as Sound Physics. However, this release will include new implementations of all of the core features of Sound Physics, with better performance and accuracy, as well as a few new features that made sense to add along the way.
+
+> After the initial release, I plan to add more features originally planned for Sound Physics, such as:
+> - Doppler Shift
+> - Simple Voice Chat integration
+> - Status effect integration
+> - And more!
+
+> A deatiled roadmap is coming soon.
+
+</details>
+
+#### What about Sound Physics Remastered? Isn't that the same thing?
+<details>
+<summary>Answer</summary>
+
+> No. Sound Physics Remastered is an outdated, obsolete, and unofficial fork of Sound Physics that was designed to serve two purposes. It provides Forge 1.17 support, and support for Simple Voice Chat. 
+
+> Despite the name, Sound Physics Remastered is **NOT** a rewritten version of Sound Physics, and in fact it became obsolete well before Sound Physics main. It is no longer actively developed besides small bugfixes and version updates.
+
+> You should not use Sound Physics Remastered unless you need Forge version, and even then keep in mind that you are not getting any of the latest features.
 
 </details>
 
@@ -31,6 +97,24 @@ This is the start of the Resounding FAQ Page. More will follow.
 > The reason I can get such good performance out of this without good hardware is twofold: First, you really don't need very many rays to get an accurate-sounding effect. With low settings, I can get convincing reverb with only 64 rays per sound. That's the equivalent of running a high-end shader on the CPU, but with a screen resolution of only *8 by 8 pixels* (as opposed to most people's 1920 by 1080) and a framerate cap of 20 FPS. Definitely doable! The difference is that with shaders you need so many rays before it starts to become playable and realistic. But with sound, It's suprising how much immersion I can squeeze out of just a handful of rays!
 
 > The second factor that makes the performance so great is the "parallel" part. Parallel Processing (in this case Multithreading) can be tricky to pull off without causing issues. But when done correctly, it allows your CPU to multitask. This means that, depending on your specific processor, you could be tracing a dozen rays or more at the same time! This definitely helps performance, especially for people that have a decent CPU and want that extra immersion.
+
+</details>
+
+## Compatibility
+
+#### Does Resounding work with the sounds in my resource pack?
+<details>
+<summary>Answer</summary>
+
+> Yes.
+
+</details>
+
+#### Does Resounding work with mod X?
+<details>
+<summary>Answer</summary>
+
+> Probably, but compatibility is not guaranteed for all mods. A list of guaranteed compatible mods will be added to the wiki soon™. If you find a compatibility issue, please report it in the [issues tab](https://github.com/thedocruby/resounding/issues).
 
 </details>
 
@@ -97,23 +181,5 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 <summary>Answer</summary>
 
 > Short answer? No. These builds are designed not to work for normal use, and require a secret developer key to use. Not to mention, they are highly unstable and unpredictable. Also, no help and support will be provided for Actions builds, so if your game crashes and you loose all your stuff, consider yourself warned. They should only be used to aid in developing this mod or another. Contact Dr. Rubisco on discord if you are interested in applying for a developer key.
-
-</details>
-
-## Compatibility
-
-#### Does Resounding work with the sounds in my resource pack?
-<details>
-<summary>Answer</summary>
-
-> Yes.
-
-</details>
-
-#### Does Resounding work with mod X?
-<details>
-<summary>Answer</summary>
-
-> Probably, but compatibility is not guaranteed for all mods. A list of guaranteed compatible mods will be added to the wiki soon™. If you find a compatibility issue, please report it in the [issues tab](https://github.com/thedocruby/resounding/issues).
 
 </details>

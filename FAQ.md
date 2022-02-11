@@ -28,7 +28,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 <details>
 <summary>Answer</summary>
 
-> See the section on alphas [here](https://github.com/thedocruby/resounding/wiki/FAQ#i-hear-resounding-is-in-alpha-wtf-does-that-mean).
+> See the section on alphas [here](https://github.com/thedocruby/resounding/wiki/FAQ#what-are-resounding-alpha-versions).
 
 </details>
 
@@ -122,7 +122,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 
 Note: For the most part, Resounding follows the guidelines of [Semantic Versioning](https://semver.org). If you have a question that is not answered here, try there. The sections below only cover pre-release versioning.
 
-#### I hear Resounding is in alpha. WTF does that mean?
+#### What are Resounding alpha versions?
 <details>
 <summary>Answer</summary>
 
@@ -136,7 +136,7 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 > - Compatibility with another mod is not guaranteed, regardless of the mod in question.
 > - Help and support is not guaranteed.
 
-> However, the stability of the alpha versions will gradually improve as they approach a beta, so you might want to judge for yourself when it is stable enough to use for regular gameplay. Also, see the section on Milestone Alphas for a more stable alternative.
+> However, the stability of the alpha versions will gradually improve as they approach a beta, so you might want to judge for yourself when it is stable enough to use for regular gameplay. Also, see the section on Milestone Alphas [here](https://github.com/thedocruby/resounding/wiki/FAQ#so-what-are-milestone-alphas) for a more stable alternative.
 
 </details>
 
@@ -148,7 +148,7 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 
 </details>
 
-#### Then what are Milestone Alphas???
+#### So what are Milestone Alphas?
 <details>
 <summary>Answer</summary>
 

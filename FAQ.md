@@ -120,7 +120,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 
 ## Versioning
 
-Note: For the most part, Resounding follows the guidelines of [Semantic Versioning](https://semver.org). If you have a question that is not answered here, try there. The sections below only cover pre-release versioning.
+Note: For the most part, Resounding follows the guidelines of [Semantic Versioning](https://semver.org). If you have a question that is not answered here, try there. The sections below only cover pre-release versioning. For more info about how versions are released, see the [Roadmap](https://github.com/thedocruby/resounding/wiki/Roadmap)
 
 #### What are Resounding alpha versions?
 <details>

@@ -20,7 +20,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 
 > There is currently no ETA for the release, nor is there a deadline. However, you can follow the development and ask specific questions on the official Discord [here](https://discord.gg/kdZ6gH7Hg6).
 
-> A detailed roadmap is coming soon.
+> For more info, see the [Roadmap](https://github.com/thedocruby/resounding/wiki/Roadmap)
 
 </details>
 
@@ -62,7 +62,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 > - Status effect integration
 > - And more!
 
-> A deatiled roadmap is coming soon.
+> For more info, see the [Roadmap](https://github.com/thedocruby/resounding/wiki/Roadmap)
 
 </details>
 

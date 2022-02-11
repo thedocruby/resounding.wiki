@@ -70,7 +70,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 <details>
 <summary>Answer</summary>
 
-> No. Sound Physics Remastered is an outdated, obsolete, and unofficial fork of Sound Physics that was designed to serve two purposes. It provides Forge 1.17 support, and support for Simple Voice Chat. 
+> No. Sound Physics Remastered is an outdated, obsolete, and unofficial fork of Sound Physics that was designed to serve two purposes: It provides Forge 1.17 support, and support for Simple Voice Chat. 
 
 > Despite the name, Sound Physics Remastered is **NOT** a rewritten version of Sound Physics, and in fact it became obsolete well before Sound Physics main. It is no longer actively developed besides small bugfixes and version updates.
 
@@ -82,7 +82,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 <details>
 <summary>Answer</summary>
 
-> See below on parallel wave tracing.
+> Yes, even better than you might think! See below on parallel wave tracing for an explanation.
 
 </details>
 
@@ -96,7 +96,7 @@ If you need an answer that is not on this page, you might want to ask for it in 
 
 > The reason I can get such good performance out of this without good hardware is twofold: First, you really don't need very many rays to get an accurate-sounding effect. With low settings, I can get convincing reverb with only 64 rays per sound. That's the equivalent of running a high-end shader on the CPU, but with a screen resolution of only *8 by 8 pixels* (as opposed to most people's 1920 by 1080) and a framerate cap of 20 FPS. Definitely doable! The difference is that with shaders you need so many rays before it starts to become playable and realistic. But with sound, It's suprising how much immersion I can squeeze out of just a handful of rays!
 
-> The second factor that makes the performance so great is the "parallel" part. Parallel Processing (in this case Multithreading) can be tricky to pull off without causing issues. But when done correctly, it allows your CPU to multitask. This means that, depending on your specific processor, you could be tracing a dozen rays or more at the same time! This definitely helps performance, especially for people that have a decent CPU and want that extra immersion.
+> The second factor that makes the performance so great is the "parallel" part. Parallel Processing (in this case Multithreading) can be tricky to pull off without causing issues. But when done correctly, it allows your CPU to multitask. This means that, depending on your specific processor, you could be tracing a dozen rays or more at the same time! This definitely helps performance, especially for people that have a decent CPU and want to crank up the settings.
 
 </details>
 
@@ -131,12 +131,12 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 
 > - Critical bugs are expected
 > - The code will change and update frequently
-> - The alpha version is not feature-complete (i.e. it is missing many core features of the parent version)
-> - User-friendliness is not a concern at this stage, so things like the config may be confusing for inexperienced users.
+> - The alpha version is not feature-complete (i.e. it is missing many core features of the release version)
+> - User-friendliness is not a concern at this stage, so things like the config may be hard to use or even incomplete.
 > - Compatibility with another mod is not guaranteed, regardless of the mod in question.
 > - Help and support is not guaranteed.
 
-> However, the stability of the alpha versions will gradually improve as they approach a beta, so you might want to judge for yourself when it is stable enough to use for regular gameplay.
+> However, the stability of the alpha versions will gradually improve as they approach a beta, so you might want to judge for yourself when it is stable enough to use for regular gameplay. Also, see the section on Milestone Alphas for a more stable alternative.
 
 </details>
 
@@ -144,7 +144,7 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 <details>
 <summary>Answer</summary>
 
-> For the most part, beta versions are just more stable alpha versions. The other major difference is that beta versions are **feature complete**, so they should have at least basic implementations of every feature planned for that release.
+> For the most part, beta versions are just more stable and user-friendly alpha versions. The other major difference is that beta versions are **feature complete**, so they should have at least basic implementations of every feature planned for that release.
 
 </details>
 
@@ -152,9 +152,9 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 <details>
 <summary>Answer</summary>
 
-> A Milestone Alpha, or Beta Candidate, is an alpha version that has all of the qualities of a beta version, but is not feature complete. These are the only alpha versions that I release to CurseForge and Modrinth, since they are so much more stable than other alpha versions. Milestone Alphas can be expected after I finish implementing one major feature of a version, before moving on to the next feature.
+> A Milestone Alpha, or Beta Candidate, is an alpha version that has all of the qualities of a beta version, but is not feature complete. These are the only alpha versions that I release to CurseForge and Modrinth, since they are so much more stable than other alpha versions. Milestone Alphas can be expected after I finish implementing one major feature of a version, before moving on to the next major feature.
 
-> These versions mark a stable "checkpoint" in development, where I can focus on things like usability and bugs to round out the changes I have just made before I move on. TBH I have never heard of anyone else doing this, but I'm sure something similar has been done before.
+> These versions mark a stable "checkpoint" in development, where I can focus on things like user-friendliness and bugs to round out the changes I have just made before I move on. TBH I have never heard of anyone else doing this, but I'm sure something similar has been done before.
 
 > To maintain consistent, SemVer-compliant versioning, Milestone Alphas will sequentially take the place of an alpha version, but will use a "bc" version designator (for Beta Candidate) to put them between Alphas and Betas alphabetically. For example, you might chronologically see a Resounding version scheme such as this:
 
@@ -163,6 +163,8 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 > - 1.0.0-bc.3
 > - 1.0.0-alpha.4
 > - 1.0.0-alpha.5
+> - 1.0.0-bc.6
+> - 1.0.0-alpha.7
 > - 1.0.0-beta.1
 > - 1.0.0-beta.2
 > - 1.0.0-rc.3
@@ -170,9 +172,11 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 
 > *Note: for those familiar with snapshots and pre-releases, you can think of alphas/bcs as snapshots, and betas/rcs as pre-releases.*
 
-> *Note: unlike beta candidates, release candidates (designated "rc") are only released if major bugs are found in the final testing phase between the last beta and the final release.*
+> *Note: release candidates (designated "rc") are only released a second time if changes must be made to the first one before release.*
 
 > *Note: bc and rc versions are only released for major versions (i.e. X.0.0)*
+
+> For more info about how versions are released, see the [Roadmap](https://github.com/thedocruby/resounding/wiki/Roadmap)
 
 </details>
 

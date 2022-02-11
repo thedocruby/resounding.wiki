@@ -167,7 +167,7 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 > - 1.0.0-alpha.7
 > - 1.0.0-beta.1
 > - 1.0.0-beta.2
-> - 1.0.0-rc.3
+> - 1.0.0-rc.1
 > - 1.0.0
 
 > *Note: for those familiar with snapshots and pre-releases, you can think of alphas/bcs as snapshots, and betas/rcs as pre-releases.*

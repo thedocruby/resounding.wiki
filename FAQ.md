@@ -156,7 +156,15 @@ Resounding 1.0.0 alphas (designated 1.0.0-alpha.X) are unstable development vers
 
 > These versions mark a stable "checkpoint" in development, where I can focus on things like user-friendliness and bugs to round out the changes I have just made before I move on. TBH I have never heard of anyone else doing this, but I'm sure something similar has been done before.
 
-> To maintain consistent, SemVer-compliant versioning, Milestone Alphas will sequentially take the place of an alpha version, but will use a "bc" version designator (for Beta Candidate) to put them between Alphas and Betas alphabetically. For example, you might chronologically see a Resounding version scheme such as this:
+> To maintain consistent, SemVer-compliant versioning, Milestone Alphas will sequentially take the place of an alpha version, but will use a "bc" version designator (for Beta Candidate) to put them between Alphas and Betas alphabetically.
+
+</details>
+
+#### Versioning example
+<details>
+<summary>Example</summary>
+
+> For example, you might chronologically see a Resounding version scheme such as this:
 
 > - 1.0.0-alpha.1
 > - 1.0.0-alpha.2

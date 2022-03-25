@@ -40,6 +40,14 @@ If you need an answer that is not on this page, you might want to ask for it in 
 
 </details>
 
+#### Will Resounding be available on CurseForge?
+<details>
+<summary>Answer</summary>
+
+> When beta and higher versions are released, they will be published on both Modrinth and CurseForge, but all alpha versions will remain exclusive to Modrinth.
+
+</details>
+
 #### Is Resounding a Client or Server mod?
 <details>
 <summary>Answer</summary>

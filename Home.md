@@ -6,3 +6,5 @@ Also, here's a few important ones:
 * [Roadmap](https://github.com/thedocruby/resounding/wiki/Roadmap)
 
 More coming soon! 😄
+
+If you still want more, you'll find other important links listed below the wiki pages.
